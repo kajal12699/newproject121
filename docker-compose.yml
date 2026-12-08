@@ -1,7 +1,6 @@
-version :"3"
-services :
-web :
-image : nginx
-build : .
-port :
--"80:80"
+services:
+  web:
+    build: .
+    image: static-website-demo:local
+    ports:
+      - "80:80"
